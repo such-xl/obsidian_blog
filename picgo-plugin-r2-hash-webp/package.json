@@ -1,0 +1,24 @@
+{
+  "name": "picgo-plugin-r2-hash-webp",
+  "version": "0.1.0",
+  "description": "Convert images to WebP and rename them with a content hash before PicGo uploads them.",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test/processor.test.js"
+  },
+  "keywords": [
+    "picgo",
+    "picgo-plugin",
+    "picgo-gui-plugin",
+    "webp",
+    "hash"
+  ],
+  "engines": {
+    "node": ">=14.15.0"
+  },
+  "dependencies": {
+    "sharp": "^0.32.6"
+  },
+  "license": "MIT"
+}
+

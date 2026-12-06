@@ -32,6 +32,8 @@ Without `CONTENT_BASE_URL`, the app renders local mock posts from `lib/mock-cont
 
 If `CONTENT_BASE_URL` is set and the remote content cannot be fetched, the app shows empty or not-found states instead of falling back to mock content.
 
+For article image hosting, see [Cloudflare R2 image hosting](docs/cloudflare-r2-image-hosting.md).
+
 Included routes:
 
 ```text
