@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArticleBody } from "@/components/article-body";
+import { transformCallouts } from "@/lib/callouts";
 import { getPost, getPosts } from "@/lib/content";
 import { formatPostDate } from "@/lib/format";
 import { highlightCodeBlocks } from "@/lib/highlight";
@@ -60,7 +61,7 @@ export default async function PostPage({ params }: PageProps) {
           ))}
         </div>
       </header>
-      <ArticleBody contentHtml={highlightCodeBlocks(post.contentHtml)} />
+      <ArticleBody contentHtml={highlightCodeBlocks(transformCallouts(post.contentHtml))} />
     </article>
   );
 }
