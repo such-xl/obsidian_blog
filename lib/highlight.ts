@@ -1,6 +1,6 @@
 import hljs from "highlight.js";
 
-const PLAIN_TEXT_LANGUAGES = new Set(["text", "plaintext", "txt", "plain", "none", "raw"]);
+const PLAIN_TEXT_LANGUAGES = new Set(["text", "plaintext", "txt", "plain", "none", "raw", "mermaid"]);
 
 const LANGUAGE_ALIASES: Record<string, string> = {
   ssh: "sshconfig",

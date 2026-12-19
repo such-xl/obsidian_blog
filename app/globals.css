@@ -550,6 +550,24 @@ details.callout[open] > summary .callout-chevron {
   box-shadow: none;
 }
 
+.article-body .mermaid-diagram {
+  margin: 1.6rem 0;
+  padding: 20px;
+  overflow-x: auto;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(32, 32, 29, 0.05);
+  -webkit-overflow-scrolling: touch;
+}
+
+.article-body .mermaid-diagram svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+}
+
 .article-body pre:not([style*="background"]) .hljs-comment,
 .article-body pre:not([style*="background"]) .hljs-quote {
   color: #829489;
