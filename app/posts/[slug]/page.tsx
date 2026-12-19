@@ -1,8 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { ArticleBody } from "@/components/article-body";
 import { getPost, getPosts } from "@/lib/content";
 import { formatPostDate } from "@/lib/format";
+import { highlightCodeBlocks } from "@/lib/highlight";
 
 type PageProps = {
   params: Promise<{
@@ -58,7 +60,7 @@ export default async function PostPage({ params }: PageProps) {
           ))}
         </div>
       </header>
-      <div className="article-body" dangerouslySetInnerHTML={{ __html: post.contentHtml }} />
+      <ArticleBody contentHtml={highlightCodeBlocks(post.contentHtml)} />
     </article>
   );
 }
