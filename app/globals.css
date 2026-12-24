@@ -568,6 +568,21 @@ details.callout[open] > summary .callout-chevron {
   margin: 0 auto;
 }
 
+.article-body .math-display,
+.article-body .math-display-inline {
+  display: block;
+  margin: 1.4rem 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 4px 0;
+  -webkit-overflow-scrolling: touch;
+}
+
+.article-body .math-display .katex-display,
+.article-body .math-display-inline .katex-display {
+  margin: 0;
+}
+
 .article-body pre:not([style*="background"]) .hljs-comment,
 .article-body pre:not([style*="background"]) .hljs-quote {
   color: #829489;

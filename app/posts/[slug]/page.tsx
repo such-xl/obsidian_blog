@@ -6,6 +6,7 @@ import { transformCallouts } from "@/lib/callouts";
 import { getPost, getPosts } from "@/lib/content";
 import { formatPostDate } from "@/lib/format";
 import { highlightCodeBlocks } from "@/lib/highlight";
+import { renderMathInHtml } from "@/lib/math";
 
 type PageProps = {
   params: Promise<{
@@ -61,7 +62,7 @@ export default async function PostPage({ params }: PageProps) {
           ))}
         </div>
       </header>
-      <ArticleBody contentHtml={highlightCodeBlocks(transformCallouts(post.contentHtml))} />
+      <ArticleBody contentHtml={highlightCodeBlocks(renderMathInHtml(transformCallouts(post.contentHtml)))} />
     </article>
   );
 }
